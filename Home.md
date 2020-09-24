@@ -4,5 +4,5 @@ Adapted from the mini-book series [_Ray Tracing in One Weekend Series_](https://
 
 Please see detailed notes on this adaptation:
 - [_Ray Tracing in One Weekend (in Idris)_](1.01-Introduction)
-- [_Ray Tracing: The Next Week (in Idris)_](book2/notes/01_Intro.md)
-- [_Ray Tracing: The Rest of Your Life (in Idris)_](book3/notes/01_Intro.md)
+- [_Ray Tracing: The Next Week (in Idris)_](2.01-Introduction)
+- [_Ray Tracing: The Rest of Your Life (in Idris)_](3.01-Introduction)
